@@ -373,22 +373,7 @@ Puedes utilizar esta lista para revisar tu propio puesto:
 - Agencia Europea para la Seguridad y la Salud en el Trabajo (EU-OSHA). [https://osha.europa.eu](https://osha.europa.eu)
 - Ministerio de Trabajo y Economía Social. [https://www.mites.gob.es](https://www.mites.gob.es)
 
-> Las imágenes de este documento son **esquemas de elaboración propia** (formato SVG, carpeta [`images/`](images/)).
 
----
 
-## 11. Autores
-
-| Nombre y apellidos | Rol en el proyecto | GitHub |
-|---|---|---|
-| _Nombre Apellido 1_ | Investigación y redacción | [@usuario1](https://github.com/) |
-| _Nombre Apellido 2_ | Maquetación y revisión | [@usuario2](https://github.com/) |
-| _Nombre Apellido 3_ | Imágenes y referencias | [@usuario3](https://github.com/) |
-
-**Ciclo formativo:** Sistemas Microinformáticos y Redes · **Módulo:** Fundamentos de Hardware · **Curso:** 2026/2027
-
-📅 _Última actualización: diciembre de 2026_
-
----
 
 <sub>Trabajo bajo licencia [Creative Commons BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).</sub>
